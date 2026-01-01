@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ultimate Arcade Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="menuScreen" class="screen active">
+    <h1 class="title">Ultimate Arcade</h1>
+    <button id="playBtn" class="btn">PLAY</button>
+</div>
+
+<div id="gameScreen" class="screen">
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+    <div id="scoreDisplay">Score: 0</div>
+</div>
+
+<div id="gameOverScreen" class="screen">
+    <h1 class="title">Game Over</h1>
+    <p id="finalScore">Score: 0</p>
+    <button id="restartBtn" class="btn">RESTART</button>
+</div>
+
+<audio id="hitSound" src="sounds/hit.wav"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
